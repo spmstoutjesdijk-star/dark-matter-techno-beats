@@ -1,0 +1,36 @@
+# Dark Matter DM-AMPER 0.3: defaults 135 BPM groove (patroon 2), externe clock-in
+wait 600
+expect bpm 135
+expect pat 1
+expect seq0 4369
+expect seq1 17476
+expect seq7 4112
+expect cmp6 1
+expect tlen4 16
+wav dm.wav
+tap PLAY
+wait 60
+expect running 1
+expect sounding0 1
+wait 1140
+tap PLAY
+wait 300
+expect running 0
+# externe clock: Start + F8's op 135 BPM (18,5 ms) via TRS
+midi TRS FA 00 00
+wait 20
+expect running 1
+expect extsync 1
+clock 24 19
+wait 100
+expect step 3
+midi TRS FC 00 00
+wait 100
+expect running 0
+wavstop
+# 0.3.1: oude flash-bank wordt genegeerd, ingebouwde DM-samples spelen altijd
+data app/tests/dm_oldbank.bin 0x97000
+reboot
+wait 600
+expect bank 0
+expect bpm 135
