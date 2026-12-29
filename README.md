@@ -1,6 +1,6 @@
 # Dark Matter Techno Beats
 
-<img src="docs/card.png" width="360" alt="Dark Matter Techno Beats">
+<img src="docs/card.png" width="180" alt="Dark Matter Techno Beats">
 
 Dear FM-1 friends,
 
