@@ -1,6 +1,6 @@
 # Dark Matter Techno Beats
 
-![Dark Matter Techno Beats](https://raw.githubusercontent.com/spmstoutjesdijk-star/dark-matter-techno-beats/main/docs/card.png)
+<img src="docs/card.png" width="360" alt="Dark Matter Techno Beats">
 
 Dear FM-1 friends,
 
