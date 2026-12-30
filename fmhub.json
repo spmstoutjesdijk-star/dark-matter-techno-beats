@@ -6,6 +6,7 @@
   ],
   "displayname": "Dark Matter Techno Beats",
   "image": "docs/card.png",
+  "video": "https://raw.githubusercontent.com/spmstoutjesdijk-star/dark-matter-techno-beats/main/docs/dark-matter-60s.mp4",
   "kinds": [
     "drums",
     "groove"
