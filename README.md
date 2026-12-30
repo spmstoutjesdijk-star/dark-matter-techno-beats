@@ -1,3 +1,5 @@
+> **Part of a pair:** Dark Matter Techno Beats is made to be played together with [Dark Matter Techno Patterns](https://thefirmwarehub.com/firmware/darkmattertechnopatterns/) on a second FM-1 — Beats carries the rhythm, Patterns carries the industrial techno sounds. Source: [dark-matter-techno-patterns](https://github.com/spmstoutjesdijk-star/dark-matter-techno-patterns).
+
 # Dark Matter Techno Beats
 
 <img src="docs/card.png" width="180" alt="Dark Matter Techno Beats">
