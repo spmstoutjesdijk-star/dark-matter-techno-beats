@@ -892,7 +892,7 @@ void app_panic(void)
 }
 
 /* ---------------------------------------------------------- Dark Matter --- */
-/* DM-AMPER 0.3: presets 1-8 EXACT als 0.1 (de maker vond 0.1 beter dan 0.2),
+/* DM-AMPER 1.0 TEST (donkerder/droger, passend bij Patterns 1.1; steps/levels exact 0.3.1): presets 1-8 EXACT als 0.1 (Stephan vond 0.1 beter dan 0.2),
  * alleen 9-16 erbij in dezelfde strakke 0.1-stijl: geen polymeter-tracklengtes,
  * geen probability/A:B conditions in 9-16 (0.1-conditions in 1-8 blijven).
  * 135 BPM, sporen 1 kick 2 rumble 3 cl hat 4 op hat 5 metal 6 stab 7 bassline 8 clap.
@@ -1074,8 +1074,8 @@ void app_splash(void)                                /* Dark Matter Techno Beats
     cv_blit(0, 24);
     cv_begin(240, 56, 0);
     cv_text((240 - text_w(&FONT_B, "TECHNO BEATS")) / 2, 0, &FONT_B, "TECHNO BEATS", C_WHITE);
-    cv_text((240 - text_w(&FONT_S, "DM-AMPER 0.3.1  based on AmperBeats")) / 2, 28, &FONT_S,
-            "DM-AMPER 0.3.1  based on AmperBeats", RGB(150, 150, 158));
+    cv_text((240 - text_w(&FONT_S, "DM-AMPER 1.0  based on AmperBeats")) / 2, 28, &FONT_S,
+            "DM-AMPER 1.0  based on AmperBeats", RGB(150, 150, 158));
     cv_blit(0, 140);
 }
 
@@ -1155,9 +1155,9 @@ void app_init(void)
             settings.rsv = 0;
         }
         settings.magic = SET_MAGIC;
-        if (settings.rsv != 0xD3u) {      /* eerste 0.3-boot: presets 1-16 geforceerd vervangen (backup!) */
+        if (settings.rsv != 0xE0u) {      /* eerste 1.0-boot: presets 1-16 geforceerd vervangen (backup!) */
             dm_seed(1);   /* 0.1-basis 1-8 + extra 9-16; 0.2-presets worden echt vervangen */
-            settings.rsv = 0xD3u;
+            settings.rsv = 0xE0u;
             settings.cur = 1;
             for (k = 0; k < ENG_CMP_N; k++)
                 settings.comp[k] = (uint8_t)eng_comp_get(k);
