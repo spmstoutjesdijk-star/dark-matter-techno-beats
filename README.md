@@ -1,4 +1,4 @@
-> **Part of a pair:** Dark Matter Techno Beats is made to be played together with [Dark Matter Techno Patterns](https://thefirmwarehub.com/firmware/darkmattertechnopatterns/) on a second FM-1 — Beats carries the rhythm, Patterns carries the industrial techno sounds. Source: \[dark-matter-techno-patterns](https://github.com/spmstoutjesdijk-star/dark-matter-techno-patterns).
+> **Part of a pair:** Dark Matter Techno Beats is made to be played together with [Dark Matter Techno Patterns](https://thefirmwarehub.com/firmware/darkmattertechnopatterns/) on a second FM-1 — Beats carries the rhythm, Patterns carries the industrial techno sounds. Source: [dark-matter-techno-patterns](https://github.com/spmstoutjesdijk-star/dark-matter-techno-patterns).
 
 **Video:** [Dark Matter in 60 seconds](docs/dark-matter-60s.mp4) — Beats + Patterns together on two FM-1s.
 
@@ -27,7 +27,7 @@ Curious to see what creations everyone comes up with!
 
 Rumble on, dudes!!
 
-\---
+---
 
 **Maker: Dark Matter** · Version 1.0 (`DM-AMPER 1.0`) · Firmware identity `FM-1\_93100`
 
